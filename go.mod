@@ -2,7 +2,7 @@ module github.com/markory/junily
 
 go 1.25
 
-require github.com/gofiber/fiber/v2 v2.52.9
+require github.com/gofiber/fiber/v2 v2.52.13
 
 require (
 	github.com/andybalholm/brotli v1.1.0 // indirect
